@@ -1,0 +1,14 @@
+{
+  "name": "image-to-pptx-pdf-tool",
+  "version": "6.0.0",
+  "description": "图片转 PPTX / PDF 工具 - 本地批量读取、拖拽排序、PPT 排版导出、一键生成 PDF",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-packager . \"图片转PPTX-PDF工具\" --platform=win32 --arch=x64 --overwrite --no-prune --ignore=\"\\.git\""
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-packager": "^17.1.2"
+  }
+}
